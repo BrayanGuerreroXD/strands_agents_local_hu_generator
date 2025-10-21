@@ -1,0 +1,6 @@
+Ayer hablamos con el cliente sobre la idea general de la aplicación.
+Quieren una app tipo lista de tareas donde cada usuario pueda crear, editar y marcar tareas como completadas.
+Mencionaron que debería ser sencilla, rápida y funcionar también en móviles.
+Además, quieren que haya un asistente conversacional que ayude al usuario a agregar tareas por voz o texto, tipo chatbot.
+El bot debería poder entender frases como “recuérdame comprar pan mañana” o “agrega tarea revisar informe a las 3pm”.
+No definieron aún si quieren autenticación, pero sí quieren que cada usuario tenga sus tareas separadas.

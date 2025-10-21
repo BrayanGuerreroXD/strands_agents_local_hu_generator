@@ -1,0 +1,4 @@
+En una llamada rápida, el cliente aclaró que la app debe tener un modo offline básico: que el usuario pueda seguir viendo sus tareas aunque no haya conexión.
+El chatbot no funcionaría sin internet, pero las listas sí deberían mostrarse.
+También dijeron que sería bueno poder filtrar las tareas por fecha, prioridad y estado (pendiente, completada, vencida).
+Les interesa que la interfaz sea limpia, tipo minimalista, con fondo claro y botones grandes.

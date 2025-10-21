@@ -1,0 +1,6 @@
+Buenas,
+El cliente envió un correo con más detalles del chatbot.
+Quiere que además de agregar tareas, el bot pueda responder preguntas simples como “¿qué tareas tengo hoy?” o “muéstrame las tareas atrasadas”.
+También sugirieron que se puedan eliminar o editar tareas desde el chat.
+Les gustaría que el bot salude al usuario al abrir la app y que recuerde su nombre.
+Pidieron que la prioridad de desarrollo esté en la función del chatbot, ya que es lo que diferencia su aplicación de otras listas de tareas comunes.

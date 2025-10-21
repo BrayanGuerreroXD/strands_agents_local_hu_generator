@@ -1,0 +1,18 @@
+Hoy tuvimos una reunión bastante completa con el cliente y su equipo de producto.
+Hablaron más a fondo de cómo imaginan la experiencia del usuario dentro de la app de tareas.
+La idea es que el chatbot sea el punto central, no un añadido. Es decir, que desde el chat se pueda hacer casi todo: crear tareas, marcarlas como terminadas, preguntar por pendientes y hasta modificar fechas.
+Mencionaron que no quieren que el usuario tenga que navegar entre muchas pantallas, sino que todo fluya en una conversación continua.
+
+Por ejemplo, si alguien dice “crea una tarea para llamar a Juan el viernes”, el bot debe crearla automáticamente con la fecha indicada, y si luego el usuario dice “cámbiala para el lunes”, debe actualizar la fecha sin pedirle que busque la tarea manualmente.
+También quieren que el bot confirme con frases naturales como: “He actualizado la tarea ‘llamar a Juan’ para el lunes, ¿deseas agregar una alerta?”.
+
+Pidieron además un sistema de notificaciones inteligentes, que pueda sugerir recordatorios según los hábitos del usuario.
+Si el usuario suele completar tareas nocturnas, el sistema podría ofrecer recordatorios a esa hora.
+No es un requerimiento técnico inmediato, pero quieren que el diseño permita crecer hacia algo así.
+
+Otro punto fue el manejo de usuarios y autenticación.
+Por ahora quieren mantenerlo simple: cada persona puede registrarse con correo y contraseña, sin redes sociales.
+Cada usuario debe ver solo sus tareas, pero en el futuro podrían permitir grupos de trabajo.
+
+Finalmente, recalcaron que el tono del chatbot debe ser empático, con un estilo de lenguaje que inspire productividad pero sin sonar robótico.
+También insistieron en que la aplicación sea accesible para personas mayores o con poca experiencia digital, con tipografía grande y comandos simples.

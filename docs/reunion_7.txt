@@ -1,0 +1,21 @@
+Durante la sesión interna con el equipo de diseño, repasamos las expectativas del cliente sobre el flujo conversacional del chatbot.
+Quieren que el bot guíe al usuario incluso si este no sabe cómo formular una tarea.
+Por ejemplo, si alguien escribe “tengo que enviar un informe mañana”, el sistema debe responder algo como “¿Deseas que te cree una tarea llamada ‘enviar informe’ para mañana?”.
+Si el usuario confirma, se registra la tarea automáticamente.
+
+El equipo de UX propuso que haya dos modos de interacción:
+
+Modo chat, completamente conversacional.
+
+Modo lista, más tradicional, con botones para agregar, editar o eliminar.
+
+Ambos modos deben sincronizarse: si el usuario agrega una tarea por chat, debe aparecer inmediatamente en la lista.
+Además, si elimina desde la lista, el bot debería notificarlo en el chat con algo como “He eliminado la tarea ‘enviar informe’ de tu lista”.
+
+Otro tema discutido fue la prioridad de tareas.
+Se definió que cada tarea debe tener tres niveles de prioridad y un color distintivo: rojo (alta), amarillo (media), verde (baja).
+El bot debe permitir cambiar la prioridad mediante comandos del tipo “pon esta tarea como urgente” o “baja la prioridad de esta tarea”.
+
+Por último, se habló del registro de historial.
+El cliente quiere que el sistema mantenga un historial básico de interacciones, para que el usuario pueda ver qué cambios hizo y cuándo.
+Esto no es visible directamente en la interfaz principal, pero sí podría mostrarse si el usuario pregunta “¿qué cambios hice hoy?”.

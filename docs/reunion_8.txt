@@ -1,0 +1,19 @@
+Asunto: Comentarios finales sobre requerimientos de la app de tareas inteligentes.
+
+El cliente envió este correo como recopilación de lo discutido durante las últimas semanas.
+Indican que la aplicación debe permitir que el chatbot gestione completamente las tareas a través del lenguaje natural, tanto texto como voz.
+Quieren que sea compatible con asistentes de voz más adelante (por ejemplo, integración con Alexa o Google Assistant), pero por ahora se mantendrá solo dentro de la app.
+
+Uno de los puntos clave es la persistencia de datos.
+Pidieron que todas las tareas, incluyendo las creadas por el chatbot, se guarden de inmediato en una base de datos local o sincronizada cuando haya internet.
+El usuario no debería perder tareas si cierra la app o si se cae la conexión.
+
+También quieren que el chatbot reconozca fechas y horas automáticamente sin que el usuario deba especificar formato.
+Ejemplo: si dice “recuérdame pagar el arriendo el 5”, el sistema debe asumir el próximo día 5 del mes actual.
+Además, si el usuario menciona expresiones como “mañana” o “la próxima semana”, el bot debe interpretarlas correctamente según la fecha actual.
+
+En cuanto a diseño, el cliente insiste en que la app sea “muy limpia”, con fondo blanco, tipografía sans-serif y un único color de acento (azul o verde).
+Sugieren que el chatbot tenga su propio avatar circular con expresiones simples, y que cada mensaje del bot se diferencie visualmente de los del usuario.
+
+El correo también incluye una lista de futuras funciones deseadas, como compartir listas con otros usuarios, tareas recurrentes y análisis de productividad, aunque estas no deben desarrollarse aún.
+El enfoque principal es dejar lista la base sólida del chatbot y la gestión individual de tareas.

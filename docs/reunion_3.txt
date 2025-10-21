@@ -1,0 +1,4 @@
+Durante la reunión con el área técnica del cliente se comentó que el chatbot debe integrarse directamente con la lógica de tareas, no solo guardar mensajes.
+El usuario puede escribir o hablar, y el bot debe interpretar la intención y crear la tarea en su lista.
+También mencionaron que quieren que el sistema aprenda con el uso: si alguien siempre pone tareas de reuniones los lunes, el bot podría sugerirlas.
+No se definió aún el nombre del asistente, pero quieren que sea personalizable.

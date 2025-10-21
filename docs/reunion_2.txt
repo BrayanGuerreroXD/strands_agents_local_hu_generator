@@ -1,0 +1,5 @@
+Hola equipo,
+El cliente nos pidió que el chatbot tenga una pequeña personalidad, que no sea solo funcional sino que responda con un tono amigable, algo tipo “Claro, ya te anoto eso 😊”.
+También pidieron que las tareas puedan tener fecha límite y prioridad (alta, media, baja).
+El sistema debería enviar recordatorios automáticos cuando se acerque la fecha de una tarea.
+Por ahora no hablaron de compartir tareas entre usuarios, eso se puede dejar para una segunda fase.
